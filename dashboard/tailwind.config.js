@@ -16,15 +16,15 @@ export default {
           DEFAULT: '#F4F3EE',
           elevated: '#EAE8E0',
         },
-        hairline: '#D5D2C8',
+        hairline: '#C9C5BA',
         carbon: {
           DEFAULT: '#0E0F10',
           elevated: '#161719',
-          hairline: '#26282B',
+          hairline: '#2A2D31',
         },
         ink: {
           DEFAULT: '#141413',
-          muted: '#5E5D59',
+          muted: '#3D3C38',
         },
         vermilion: {
           DEFAULT: '#E63B2E',
@@ -49,7 +49,6 @@ export default {
       },
       transitionTimingFunction: {
         expo: 'cubic-bezier(0.19, 1, 0.22, 1)',
-        arch: 'cubic-bezier(0.76, 0, 0.24, 1)',
       },
     },
   },

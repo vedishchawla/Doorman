@@ -18,7 +18,7 @@ spec:
       containers:
         - name: opa
           image: openpolicyagent/opa:0.70.0
-          args: ["run", "--server", "/policies"]
+          args: ["run", "--server", "/policies/authz.rego", "/policies/data.json"]
           ports:
             - containerPort: 8181
               name: http

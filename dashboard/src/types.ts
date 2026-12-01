@@ -111,3 +111,4 @@ export interface InfraStatus {
 }
 
 export type PageId = 'overview' | 'simulator' | 'audit' | 'policy-tester' | 'benchmarks' | 'about';
+export type ViewTab = 'overview' | 'sandbox' | 'policy' | 'benchmarks' | 'audit' | 'cloud';

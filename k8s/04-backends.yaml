@@ -30,6 +30,10 @@ spec:
               value: /certs/backend-a.crt
             - name: MTLS_KEY_FILE
               value: /certs/backend-a.key
+            - name: MTLS_CLIENT_CERT_FILE
+              value: /certs/proxy-client.crt
+            - name: MTLS_CLIENT_KEY_FILE
+              value: /certs/proxy-client.key
           ports:
             - containerPort: 8080
               name: https-mtls
@@ -100,6 +104,10 @@ spec:
               value: /certs/backend-b.crt
             - name: MTLS_KEY_FILE
               value: /certs/backend-b.key
+            - name: MTLS_CLIENT_CERT_FILE
+              value: /certs/proxy-client.crt
+            - name: MTLS_CLIENT_KEY_FILE
+              value: /certs/proxy-client.key
           ports:
             - containerPort: 8080
               name: https-mtls

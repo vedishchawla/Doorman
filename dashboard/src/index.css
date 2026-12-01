@@ -40,7 +40,6 @@
   transition-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
 }
 
-/* HMR-safe explicit surface utilities */
 .surface-carbon {
   background-color: #0E0F10;
   color: #F4F3EE;
@@ -63,19 +62,18 @@
 
 .arch-grid-bone {
   background-image:
-    linear-gradient(to right, rgba(20, 20, 19, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(20, 20, 19, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(20, 20, 19, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 19, 0.045) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
 .arch-grid-carbon {
   background-image:
-    linear-gradient(to right, rgba(244, 243, 238, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(244, 243, 238, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(244, 243, 238, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 243, 238, 0.045) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
-/* Custom crisp scrollbars */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -84,7 +82,7 @@
   background: #EAE8E0;
 }
 ::-webkit-scrollbar-thumb {
-  background: #6E6B62;
+  background: #78756C;
   border-radius: 0px;
 }
 ::-webkit-scrollbar-thumb:hover {
